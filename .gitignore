@@ -1,0 +1,11 @@
+node_modules
+
+/.cache
+/build
+.env
+.next/
+.vercel
+
+*storybook.log
+storybook-static
+.env*

@@ -1,0 +1,147 @@
+@theme {
+  --color-midnight-50: #e4f7ff;
+  --color-midnight-100: #cfefff;
+  --color-midnight-200: #a8e0ff;
+  --color-midnight-300: #74c9ff;
+  --color-midnight-400: #3e9fff;
+  --color-midnight-500: #1373ff;
+  --color-midnight-600: #0061ff;
+  --color-midnight-700: #0061ff;
+  --color-midnight-800: #0057e4;
+  --color-midnight-900: #003db0;
+  --color-midnight-950: #000f2f;
+
+  /* CUSTOM CSS */
+  --breakpoint-xs: 24rem;
+  --animate-gradient: gradient 2s ease infinite;
+  --animate-pop: pop 0.5s ease;
+  --animate-pin-bounce: pin-bounce 3.5s
+    cubic-bezier(0.68, -0.55, 0.265, 1.55) forwards;
+  --text-2xs: 10px;
+  @keyframes pop {
+    0% {
+      transform: scaleX(1);
+    }
+    20% {
+      transform: scale3d(1.25, 0.75, 1);
+    }
+    30% {
+      transform: scale3d(0.75, 1.25, 1);
+    }
+    50% {
+      transform: scale3d(1.15, 0.85, 1);
+    }
+    65% {
+      transform: scale3d(0.95, 1.05, 1);
+    }
+    75% {
+      transform: scale3d(1.05, 0.95, 1);
+    }
+    100% {
+      transform: scaleX(1);
+    }
+  }
+
+  @keyframes pin-bounce {
+    0% {
+      opacity: 0;
+      transform: scale(0);
+    }
+    3% {
+      opacity: 1;
+      transform: scale(1.2);
+    }
+    6% {
+      opacity: 1;
+      transform: scale(0.9);
+    }
+    9% {
+      opacity: 1;
+      transform: scale(1.05);
+    }
+    12% {
+      opacity: 1;
+      transform: scale(0.98);
+    }
+    15% {
+      opacity: 1;
+      transform: scale(1.01);
+    }
+    18% {
+      opacity: 1;
+      transform: scale(1);
+    }
+    82% {
+      opacity: 1;
+      transform: scale(1);
+    }
+    86% {
+      opacity: 0.8;
+      transform: scale(0.95);
+    }
+    90% {
+      opacity: 0.4;
+      transform: scale(1.1);
+    }
+    94% {
+      opacity: 0.2;
+      transform: scale(0.8);
+    }
+    100% {
+      opacity: 0;
+      transform: scale(0);
+    }
+  }
+}
+
+.user-menu[data-state="open"] {
+  animation: slideInFromRight 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.user-menu[data-state="closed"] {
+  animation: slideOutToRight 0.3s cubic-bezier(0.4, 0, 1, 1) forwards;
+}
+
+@keyframes slideInFromRight {
+  from {
+    transform: translateX(110%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+@keyframes slideOutToRight {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(110%);
+  }
+}
+
+.mobile-controls[data-state="open"] {
+  animation: slideInFromLeft 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.mobile-controls[data-state="closed"] {
+  animation: slideOutToLeft 0.3s cubic-bezier(0.4, 0, 1, 1) forwards;
+}
+
+@keyframes slideInFromLeft {
+  from {
+    transform: translateX(-110%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+@keyframes slideOutToLeft {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-110%);
+  }
+}

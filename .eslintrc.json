@@ -1,0 +1,8 @@
+{
+  "extends": [
+    "prettier",
+    "plugin:@next/next/recommended",
+    "next/typescript",
+    "plugin:storybook/recommended"
+  ]
+}

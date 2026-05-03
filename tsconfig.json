@@ -1,0 +1,82 @@
+{
+  "include": [
+    "**/*.ts",
+    "**/*.tsx",
+    "**/.client/**/*.ts",
+    "**/.client/**/*.tsx",
+    "**/.server/**/*.ts",
+    "**/.server/**/*.tsx",
+    ".next/types/**/*.ts",
+    ".eslintrc.mjs"
+  ],
+  "compilerOptions": {
+    "lib": [
+      "DOM",
+      "DOM.Iterable",
+      "ES2022"
+    ],
+    "types": [
+      "vite/client"
+    ],
+    "isolatedModules": true,
+    "esModuleInterop": true,
+    "jsx": "preserve",
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "resolveJsonModule": true,
+    "target": "ES2022",
+    "strict": true,
+    "allowJs": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "baseUrl": ".",
+    "paths": {
+      "@/*": [
+        "./app/*"
+      ],
+      "@auth/*": [
+        "auth/*"
+      ],
+      "@common/*": [
+        "common/*"
+      ],
+      "@components/*": [
+        "common/components/*"
+      ],
+      "@config/*": [
+        "common/config/*"
+      ],
+      "@hooks/*": [
+        "common/hooks/*"
+      ],
+      "@lib/*": [
+        "lib/*"
+      ],
+      "@public/*": [
+        "./public/*"
+      ],
+      "@store/*": [
+        "common/store/*"
+      ],
+      "@types": [
+        "./types.d.ts"
+      ],
+      "@ui/*": [
+        "common/ui/*"
+      ],
+      "@util/*": [
+        "common/util/*"
+      ]
+    },
+    "noEmit": true,
+    "incremental": true,
+    "plugins": [
+      {
+        "name": "next"
+      }
+    ]
+  },
+  "exclude": [
+    "node_modules"
+  ]
+}

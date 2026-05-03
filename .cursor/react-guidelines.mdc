@@ -1,0 +1,30 @@
+---
+globs: *.tsx
+alwaysApply: false
+---
+
+Modules are routes in NextJS.
+
+All components should be memoized.
+
+All component methods and calculations should be memoized.
+
+For one component to be common, need to be used in more than one module (route).
+
+Tailwind styles should be organized alphabetically.
+
+All types but component property types should be defined on the main types file at the root of the project.
+
+All react components should be functional, and should use types.
+
+Never use inline event handlers, always define memoized callbacks with useCallback.
+
+Split Tailwind classes with clsx into these seven categories:
+
+1. Layout — width, height, padding, margin
+2. Background — colors, gradients
+3. Borders — border styles, colors
+4. Shape & Effects — rounded, shadow, overflow
+5. Flex/Grid — display, alignment
+6. Interactive States — hover, focus, active
+7. Animations — transitions, transforms
